@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberVue Sécurité - App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --cyber-blue: #1a3a5f;
+            --cyber-orange: #f48120;
+        }
+        .bg-cyber { background-color: var(--cyber-blue); }
+        .text-cyber-orange { color: var(--cyber-orange); }
+        .border-cyber-orange { border-color: var(--cyber-orange); }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <header class="bg-cyber text-white p-6 text-center shadow-lg">
+        <img src="1000142320.jpg" alt="Logo CyberVue" class="w-24 h-24 mx-auto mb-4 rounded-full border-2 border-white">
+        <h1 class="text-2xl font-bold">CyberVue Sécurité</h1>
+        <p class="text-sm opacity-80">L'expertise au service de votre sérénité</p>
+    </header>
+
+    <main class="p-4 max-w-md mx-auto">
+        
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold mb-4 text-gray-800 border-b-2 border-cyber-orange inline-block">Nos Services</h2>
+            <div class="grid grid-cols-1 gap-4 mt-2">
+                <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <h3 class="font-bold">Vidéosurveillance IA</h3>
+                    <p class="text-sm text-gray-600">Installation et configuration de caméras intelligentes.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <h3 class="font-bold">Maintenance Électronique</h3>
+                    <p class="text-sm text-gray-600">Diagnostic et réparation de circuits imprimés (PCB).</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-6 rounded-xl shadow-md">
+            <h2 class="text-xl font-semibold mb-4 text-cyber-blue">Demander un Devis</h2>
+            <form action="mailto:cybervuesecurite@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium">Nom / Entreprise</label>
+                    <input type="text" name="Nom" class="w-full p-2 border rounded shadow-sm" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium">Service souhaité</label>
+                    <select name="Service" class="w-full p-2 border rounded shadow-sm">
+                        <option>Vidéosurveillance</option>
+                        <option>Maintenance Électronique</option>
+                        <option>Audit de Sécurité</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium">Message</label>
+                    <textarea name="Message" rows="3" class="w-full p-2 border rounded shadow-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-cyber text-white py-3 rounded-lg font-bold hover:bg-blue-900 transition">
+                    Envoyer la demande
+                </button>
+            </form>
+        </section>
+
+        <section class="mt-8 text-center space-y-4">
+            <a href="tel:629121864" class="block w-full bg-green-500 text-white py-3 rounded-lg font-bold">
+                📞 Appeler le 629121864
+            </a>
+            <p class="text-xs text-gray-500">Contact : cybervuesecurite@gmail.com</p>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 text-gray-400 text-xs">
+        &copy; 2026 CyberVue Sécurité. Tous droits réservés.
+    </footer>
+
+</body>
+</html>
